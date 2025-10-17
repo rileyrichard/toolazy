@@ -1,0 +1,24 @@
+[23:02:41] [User Authenticator #2/INFO]: UUID of player Joystick299 is c775c0d7-0e9e-407a-b9b6-4ec71b8c32ef
+[23:02:42] [Server thread/INFO]: Joystick299 joined the game
+[23:02:42] [Server thread/INFO]: Joystick299[/73.60.35.95:53061] logged in with entity id 762 at ([paradise]-368.10804167219885, 56.0, -374.2363944526577)
+[23:03:29] [Server thread/INFO]: Joystick299 lost connection: Disconnected
+[23:03:29] [Server thread/INFO]: Joystick299 left the game
+[23:04:29] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:05:50] [User Authenticator #3/INFO]: UUID of player Joystick299 is c775c0d7-0e9e-407a-b9b6-4ec71b8c32ef
+[23:05:50] [Server thread/INFO]: Joystick299 joined the game
+[23:05:50] [Server thread/INFO]: Joystick299[/73.60.35.95:54089] logged in with entity id 1114 at ([paradise]-353.547802912437, 55.5, -394.12497145416864)
+[23:08:46] [Server thread/INFO]: Joystick299 lost connection: Disconnected
+[23:08:46] [Server thread/INFO]: Joystick299 left the game
+[23:09:45] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:10:16] [User Authenticator #4/INFO]: UUID of player Joystick299 is c775c0d7-0e9e-407a-b9b6-4ec71b8c32ef
+[23:10:16] [Server thread/INFO]: Joystick299 joined the game
+[23:10:16] [Server thread/INFO]: Joystick299[/73.60.35.95:50935] logged in with entity id 1859 at ([paradise]-385.97506596855266, 56.0, -389.50807822843825)
+[23:17:53] [Server thread/INFO]: Joystick299 lost connection: Disconnected
+[23:17:53] [Server thread/INFO]: Joystick299 left the game
+[23:18:01] [User Authenticator #5/INFO]: UUID of player Joystick299 is c775c0d7-0e9e-407a-b9b6-4ec71b8c32ef
+[23:18:01] [Server thread/INFO]: Joystick299 joined the game
+[23:18:01] [Server thread/INFO]: Joystick299[/73.60.35.95:45319] logged in with entity id 3207 at ([paradise]-349.34564780690187, 55.5, -349.7904851973456)
+[23:23:51] [Server thread/INFO]: Villager Villager['Librarian'/6471, uuid='ffffffc6-0000-61f3-ffff-ffc6000061f3', l='ServerLevel[paradise]', x=-379.43, y=56.00, z=-345.04, cpos=[-24, -22], tl=1613495, v=true] died, message: 'Librarian was slain by Zombie'
+[23:24:05] [Server thread/INFO]: Joystick299 lost connection: Disconnected
+[23:24:05] [Server thread/INFO]: Joystick299 left the game
+[23:25:05] [Server thread/INFO]: Server empty for 60 seconds, pausing

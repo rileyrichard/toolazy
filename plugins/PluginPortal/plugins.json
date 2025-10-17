@@ -1,0 +1,20 @@
+[
+  {
+    "platformId": "5qkQnnWO",
+    "name": "PluginPortal",
+    "version": "2.0.4",
+    "platform": "MODRINTH",
+    "sha256": "6c9780fe6912159d4f75821b4f8e3e4fd835591788ff3957e70578c38a861dda",
+    "sha512": "d2b27287836048fd466ebddf748fd0a11dd0af0b038e759d5308a69c9ed5d065ec8b384eeb0e87df479b181f149bb337ea34d9844e640922b5fec0259f6e2151",
+    "installedAt": 1739226467566
+  },
+  {
+    "platformId": "62680",
+    "name": "NotTooExpensive",
+    "version": "1.3.4",
+    "platform": "SPIGOTMC",
+    "sha256": "1abe0de535ecfdca96aa71ddbb300ce46b6fc3f6980add0c24f5eeffffc35d75",
+    "sha512": "d87754479f461b6f9ef8875cf56e994473d9cc31a7299335ef8f320304152e39c2e47aa52bc73affb094757ac81519f5df5d58d4525f269d0adf04217be16496",
+    "installedAt": 1739226572181
+  }
+]
